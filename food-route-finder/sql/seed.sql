@@ -1,0 +1,57 @@
+USE food_delivery;
+
+INSERT INTO locations (id, name) VALUES
+(1,'Central Market'),
+(2,'City Mall'),
+(3,'Railway Station'),
+(4,'Bus Stand'),
+(5,'University'),
+(6,'Tech Park'),
+(7,'Lake View'),
+(8,'Old Town'),
+(9,'Green Colony'),
+(10,'Hospital'),
+(11,'Stadium'),
+(12,'Museum'),
+(13,'Airport Road'),
+(14,'River Side'),
+(15,'Hill View'),
+(16,'Civil Lines'),
+(17,'Sector 5'),
+(18,'Sector 9'),
+(19,'Library'),
+(20,'Food Street');
+
+INSERT INTO roads (from_id, to_id, distance_km) VALUES
+(1,2,2.1),
+(1,3,1.5),
+(2,4,1.8),
+(3,4,2.4),
+(3,8,1.2),
+(4,5,3.0),
+(5,6,2.2),
+(5,9,1.9),
+(6,13,4.5),
+(2,7,2.7),
+(7,14,1.6),
+(8,14,2.0),
+(8,12,1.1),
+(12,19,0.9),
+(19,16,1.4),
+(16,10,1.3),
+(10,9,2.5),
+(9,17,1.7),
+(17,18,1.0),
+(18,6,2.3),
+(10,11,2.0),
+(11,15,3.1),
+(15,13,3.8),
+(20,1,0.8),
+(20,12,1.6),
+(16,11,2.6);
+
+INSERT INTO restaurants (id, name, location_id) VALUES
+(1,'Spice Hub',20),
+(2,'Pizza Corner',2),
+(3,'Dosa Point',8),
+(4,'Biryani House',9);
